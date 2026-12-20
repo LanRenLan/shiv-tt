@@ -2,6 +2,8 @@
 
 [**打开交互式 3D 模型 ↗**](https://lanrenlan.github.io/shiv-tt/) · [查看测量基准与参考资料](#测量基准与参考资料) · [在本地查看](#在本地查看)
 
+[Explore the 3D bike](https://lanrenlan.github.io/shiv-tt/) · An independent reconstruction of Remco Evenepoel’s time trial bike from Stage 2 of the 2026 UAE Tour. Drag to rotate, scroll to zoom and double-click a component to inspect it. The first visit downloads about 686 MB.
+
 这台车以雷姆科·艾菲内普尔在 2026 年环阿联酋第二赛段使用的计时车为原型。模型以 Specialized 公布的 XS 码几何为基准，结合比赛画面和器材照片复原车架、定制休息把、坐垫、传动及涂装。
 
 **首次打开约需下载 686 MB**，建议使用电脑、稳定的网络和支持 WebGL 2 的现代浏览器。完整模型加载后可以直接在页面中检查零件、测距或下载 GLB。手机内存不足时，浏览器可能会中断加载。
